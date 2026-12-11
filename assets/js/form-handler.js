@@ -6,7 +6,7 @@
 document.addEventListener("DOMContentLoaded", function () {
     console.log("Form Handler Version 1.3 Loaded");
     
-    const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwGoOspi4mQifEM4X8OSJvcxLRRbhHgXxfhQwdO7cQ9KVHuzgiK3PSBPB-IPgj_OP-DNA/exec";
+    const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxBx3SQ1FljaIsXoOqTCP3J5zwLBNo3Lrm_ygog8iVqwDytmoU6fKfXAlgWSkw6xz-X/exec";
 
     function scrapeTaxiData() {
         console.log("Scraping taxi data from DOM...");
